@@ -74,7 +74,7 @@ export const coreStack = [
 export const skills: { group: string; items: string[] }[] = [
   { group: 'Backend', items: ['C#', 'ASP.NET Core MVC', 'Entity Framework Core', 'REST APIs', 'Business logic'] },
   { group: 'Data & quality', items: ['SQL Server', 'Data modelling', 'Authentication', 'Authorization', 'Unit testing', 'Integration testing'] },
-  { group: 'DevOps, containers & cloud', items: ['Docker', 'Linux / Ubuntu', 'Terraform', 'Prometheus', 'Grafana', 'Git', 'GitHub Actions', 'CI/CD fundamentals'] },
+  { group: 'DevOps, containers & cloud', items: ['Docker', 'Linux / Ubuntu', 'Terraform', 'Jenkins', 'Prometheus', 'Grafana', 'Git', 'GitHub Actions', 'CI/CD fundamentals'] },
 ]
 
 export const focusAreas = [
@@ -114,7 +114,7 @@ export const education = [
   },
 ]
 
-export const certificates = [
+export const certificates: { title: string; issued?: string }[] = [
   { title: 'Programming Basics with C#', issued: 'Sep 2024' },
   { title: 'Programming Fundamentals with C#', issued: 'Jan 2025' },
   { title: 'C# Advanced', issued: 'May 2025' },
@@ -125,4 +125,6 @@ export const certificates = [
   { title: 'ASP.NET Advanced', issued: 'Feb 2026' },
   { title: 'IT Career Booster', issued: 'Feb 2026' },
   { title: 'HTML & CSS', issued: 'May 2026' },
+  { title: 'Software Engineering and DevOps' },
+  { title: 'Containers and Cloud' },
 ]

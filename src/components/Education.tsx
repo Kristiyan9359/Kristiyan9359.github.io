@@ -36,7 +36,7 @@ export function Education() {
             <li key={cert.title} className="border-t border-border first:border-t-0 sm:[&:nth-child(2)]:border-t-0">
               <div className="flex items-center justify-between gap-4 py-3 text-sm">
                 <span>{cert.title}</span>
-                <span className="font-mono text-xs text-muted">{cert.issued}</span>
+                {cert.issued && <span className="font-mono text-xs text-muted">{cert.issued}</span>}
               </div>
             </li>
           ))}
