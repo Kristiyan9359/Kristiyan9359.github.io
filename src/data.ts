@@ -125,6 +125,6 @@ export const certificates: { title: string; issued?: string }[] = [
   { title: 'ASP.NET Advanced', issued: 'Feb 2026' },
   { title: 'IT Career Booster', issued: 'Feb 2026' },
   { title: 'HTML & CSS', issued: 'May 2026' },
-  { title: 'Software Engineering and DevOps' },
-  { title: 'Containers and Cloud' },
+  { title: 'Software Engineering and DevOps', issued: 'Oct 2026' },
+  { title: 'Containers and Cloud', issued: 'Dec 2026' },
 ]

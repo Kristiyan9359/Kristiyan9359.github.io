@@ -41,9 +41,6 @@ export function Education() {
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-xs leading-relaxed text-muted">
-          Certificate dates are based on the details in my profile README. Individual verification links can be added where available.
-        </p>
       </div>
     </Section>
   )
