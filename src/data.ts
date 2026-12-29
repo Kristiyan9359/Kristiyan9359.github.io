@@ -114,17 +114,69 @@ export const education = [
   },
 ]
 
-export const certificates: { title: string; issued?: string }[] = [
-  { title: 'Programming Basics with C#', issued: 'Sep 2024' },
-  { title: 'Programming Fundamentals with C#', issued: 'Jan 2025' },
-  { title: 'C# Advanced', issued: 'May 2025' },
-  { title: 'C# OOP', issued: 'Jun 2025' },
-  { title: 'MS SQL', issued: 'Sep 2025' },
-  { title: 'Entity Framework Core', issued: 'Oct 2025' },
-  { title: 'ASP.NET Fundamentals', issued: 'Jan 2026' },
-  { title: 'ASP.NET Advanced', issued: 'Feb 2026' },
-  { title: 'IT Career Booster', issued: 'Feb 2026' },
-  { title: 'HTML & CSS', issued: 'May 2026' },
-  { title: 'Software Engineering and DevOps', issued: 'Oct 2026' },
-  { title: 'Containers and Cloud', issued: 'Dec 2026' },
+export const certificates: {
+  title: string
+  issued: string
+  url: string
+}[] = [
+  {
+    title: 'Programming Basics with C#',
+    issued: 'Oct 2024',
+    url: 'https://softuni.bg/certificates/details/227237/76513692',
+  },
+  {
+    title: 'Programming Fundamentals with C#',
+    issued: 'Mar 2025',
+    url: 'https://softuni.bg/certificates/details/239897/e551f9f7',
+  },
+  {
+    title: 'C# Advanced',
+    issued: 'Jun 2025',
+    url: 'https://softuni.bg/certificates/details/245108/f6e3f0f0',
+  },
+  {
+    title: 'C# OOP',
+    issued: 'Aug 2025',
+    url: 'https://softuni.bg/certificates/details/248362/cb76c10c',
+  },
+  {
+    title: 'MS SQL',
+    issued: 'Oct 2025',
+    url: 'https://softuni.bg/certificates/details/250882/25e66b1b',
+  },
+  {
+    title: 'Entity Framework Core',
+    issued: 'Dec 2025',
+    url: 'https://softuni.bg/certificates/details/253692/a1159644',
+  },
+  {
+    title: 'ASP.NET Fundamentals',
+    issued: 'Mar 2026',
+    url: 'https://softuni.bg/certificates/details/257918/8b418d73',
+  },
+  {
+    title: 'ASP.NET Advanced',
+    issued: 'Apr 2026',
+    url: 'https://softuni.bg/certificates/details/260008/4bbbc281',
+  },
+  {
+    title: 'HTML & CSS',
+    issued: 'Jul 2026',
+    url: 'https://softuni.bg/certificates/details/262739/f65e9620',
+  },
+  {
+    title: 'JS FrontEnd',
+    issued: 'Aug 2026',
+    url: 'https://softuni.bg/certificates/details/264656/681f6530',
+  },
+  {
+    title: 'Software Engineering and DevOps',
+    issued: 'Oct 2026',
+    url: 'https://softuni.bg/certificates/details/266646/6f5b0650',
+  },
+  {
+    title: 'Containers and Cloud',
+    issued: 'Dec 2026',
+    url: 'https://softuni.bg/certificates/details/268623/d04ad80f',
+  },
 ]
