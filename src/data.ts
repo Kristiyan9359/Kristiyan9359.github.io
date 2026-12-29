@@ -3,7 +3,7 @@ export const profile = {
   role: 'Junior C# / .NET Developer',
   headline: 'I build backend-focused web applications with .NET.',
   intro:
-    'I work with C#, ASP.NET Core MVC, Entity Framework Core and SQL Server. I care about clear business logic, secure authorization, reliable data access and tests that protect important behaviour.',
+    'I work with C#, ASP.NET Core MVC, Entity Framework Core and SQL Server. I care about clear business logic, secure authorization, reliable data access and tests that protect important behaviour. I have also completed DevOps, Containers and Cloud training, gaining knowledge of containerization, Linux, infrastructure as code and monitoring.',
   location: 'Bulgaria',
   links: {
     github: 'https://github.com/Kristiyan9359',
@@ -74,7 +74,7 @@ export const coreStack = [
 export const skills: { group: string; items: string[] }[] = [
   { group: 'Backend', items: ['C#', 'ASP.NET Core MVC', 'Entity Framework Core', 'REST APIs', 'Business logic'] },
   { group: 'Data & quality', items: ['SQL Server', 'Data modelling', 'Authentication', 'Authorization', 'Unit testing', 'Integration testing'] },
-  { group: 'Tools & delivery', items: ['Git', 'GitHub', 'GitHub Actions', 'Visual Studio', 'Docker — learning', 'Jenkins — learning', 'Ubuntu / Linux — learning', 'Cloud fundamentals — learning'] },
+  { group: 'DevOps, containers & cloud', items: ['Docker', 'Linux / Ubuntu', 'Terraform', 'Prometheus', 'Grafana', 'Git', 'GitHub Actions', 'CI/CD fundamentals'] },
 ]
 
 export const focusAreas = [
@@ -90,26 +90,27 @@ export const focusAreas = [
   },
   {
     title: 'Security & testing',
-    description: 'Learning to enforce authorization at the business level and protect important behaviour with automated tests.',
+    description: 'Enforcing authorization at the business level and protecting important behaviour with automated tests.',
     tags: ['Identity', 'Authorization', 'xUnit'],
   },
   {
-    title: 'DevOps',
-    description: 'Currently learning the DevOps workflow: working in Ubuntu/Linux, building container images with Docker, automating pipelines with Jenkins and GitHub Actions, and exploring cloud fundamentals.',
-    tags: ['Ubuntu / Linux', 'Docker', 'Jenkins', 'GitHub Actions', 'CI/CD', 'Cloud fundamentals'],
+    title: 'DevOps, containers & cloud',
+    description: 'Completed DevOps, Containers and Cloud training covering Docker containerization, Linux system fundamentals, infrastructure as code with Terraform, and monitoring with Prometheus and Grafana.',
+    tags: ['Docker', 'Linux / Ubuntu', 'Terraform', 'Prometheus', 'Grafana'],
   },
 ]
 
 export const education = [
   {
     school: 'Software University (SoftUni)',
-    degree: 'C# and .NET development training',
-    period: '2024 – present',
+    degree: 'C# and .NET development pathway — graduated with distinction and received diploma',
+    period: 'Completed',
+    achievement: 'Graduated with distinction',
   },
   {
-    school: 'DevOps training',
-    degree: 'Currently learning automation, Linux, Docker and cloud fundamentals',
-    period: '2026 – present',
+    school: 'DevOps, Containers and Cloud',
+    degree: 'Completed training in Docker, Linux, Terraform, Prometheus and Grafana',
+    period: 'Completed',
   },
 ]
 
